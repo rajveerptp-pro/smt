@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1b4332"/>
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="none" stroke="#4ade80" stroke-width="16"/>
+  <path d="M128 336 L192 176 L264 312 L344 160" fill="none" stroke="#fde047" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="364" cy="340" r="46" fill="#38bdf8"/>
+  <text x="256" y="438" fill="#f8fafc" font-size="64" font-weight="800" font-family="Segoe UI, sans-serif" text-anchor="middle">NOTE 3</text>
+</svg>
